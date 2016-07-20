@@ -11,7 +11,7 @@
 * 
 
 ### Smart Contracts
-* [Smart Contracts, N. Szabo](http://szabo.best.vwh.net/ )
+* [Smart Contracts, N. Szabo](http://szabo.best.vwh.net/smart_contracts_idea.html/ )
 * 
 * 
 
