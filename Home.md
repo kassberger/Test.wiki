@@ -1,1 +1,1 @@
-Welcome to the Test wiki!
+Welcome to blocklab, the blockchain network in the Stuttgart area.
